@@ -1,0 +1,2 @@
+insert into users('FirstName','LastName','Email','UserPassword','UserRole') 
+values('Taraka Sai Ram','Vadlapudi','tharaksairam16@gmail.com','$2b$12$PcdDZhTqc4OFfI4dtNuSFOyhDbr2bkw56VUZ.0jvlQBHQT/QQmsAu','A')
